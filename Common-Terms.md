@@ -1,6 +1,6 @@
 # Optimus
 Optimus is a term used by nVidia to describe Laptops with switchable graphics. This means there are two GPUs present in the system.
-One integrated into the CPU (also called APU in this case) called iGPU and a dedicated nVidia GPU also called the dGPU.
+One integrated into the CPU (aka. APU) called iGPU and a dedicated nVidia GPU also called the dGPU.
 
 # PRIME Render Offload
 PRIME Render Offload is a term used by nVidia to dynamically run a certain application on the dGPU by setting a few environment variables.

@@ -53,3 +53,13 @@ Therefore instead of porting an existing application to be a flatpak I just deve
 already in mind.
 
 **NOTE:** This application does work outside flatpak in case you want it to be a native package.
+
+# I don't run the flatpak version of this application can I still open up a bug report?
+
+It is advised to verify first if the issue also exists within the flatpak release of this application.
+If so feel free to open up a pub report here.
+
+# I don't like to use the flatpak version can I request a native package for <insert distribution here>?
+
+There are no issues with native packages and the app is developed to also work outside flatpak.
+While I try my best to make the application work outside of the confines of flatpak as well I also want to keep the maintenance burden as low as possible. Which means the only "officially" supported distribution format is flatpak.

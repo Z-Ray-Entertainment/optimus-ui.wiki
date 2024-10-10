@@ -9,7 +9,9 @@ PRIME Render Offload is a term used by nVidia to dynamically run a certain appli
 
 `__NV_PRIME_RENDER_OFFLOAD=1 __VK_LAYER_NV_optimus=NVIDIA_only __GLX_VENDOR_LIBRARY_NAME=nvidia <app_goes_here>`
 
-Some distributions offer a script called `prime-run` to ease up the process. Note: prime-run is not to be confused with prime-select, optirun or primus-run. These are entirely different things.
+Some distributions offer a script called `prime-run` to ease up the process.
+
+**Note:** prime-run is not to be confused with prime-select, optirun or primus-run. These are entirely different things.
 
 **Note:** You can make use of prime-run or the above environment variables using OptimusUI only if the system runs in `Offload` mode. Also this requires at least nVidia driver version 435 or newer.
 

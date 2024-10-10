@@ -57,7 +57,7 @@ already in mind.
 # I don't run the flatpak version of this application can I still open up a bug report?
 
 It is advised to verify first if the issue also exists within the flatpak release of this application.
-If so feel free to open up a pub report here.
+If so feel free to open up a bug report here.
 
 # I don't like to use the flatpak version can I request a native package for _insert_distribution_here_?
 

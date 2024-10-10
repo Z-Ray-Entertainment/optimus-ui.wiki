@@ -28,9 +28,10 @@ This allows open source drivers to be developed and make use of advanced GPU fea
 [NVIDIA Readme about GSP](https://download.nvidia.com/XFree86/Linux-x86_64/510.39.01/README/gsp.html)
 
 # Bubmlebee
-Bumblebee is a legacy way of offloading OpenGL applications to the dedicated nVidia GPU with dynamic power management enabled using bbswitch. However bumblebee is no longer maintained and works with OpenGL only. Which renders applications making use of the Vulkan API unusable using this method.
+Bumblebee is a legacy way of offloading OpenGL applications to the dedicated nVidia GPU with dynamic power management enabled using bbswitch. However bumblebee is barely maintained as nvidia supports Offloading in recent GPUs just fine. Also bumblebee is limited to offload OpenGL only. Which renders applications making use of the Vulkan API unusable using this method. 
+Major example would be any Windows Game running on Linux using tools like DXVK or VKD3D.
 
-**Note:** bumblebee is not to be confused with bbswitch they are different things
+**Note:** bumblebee is not to be confused with bbswitch they are different things even though bbswitch is maintained by the Bumblebee-Project as well.
 
 [Bumblebee Project Page](https://github.com/Bumblebee-Project/Bumblebee)
 

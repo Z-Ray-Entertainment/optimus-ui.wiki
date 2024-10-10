@@ -6,6 +6,7 @@ One integrated into the CPU (aka. APU) called iGPU and a dedicated nVidia GPU al
 
 # PRIME Render Offload
 PRIME Render Offload is a term used by nVidia to dynamically run a certain application on the dGPU by setting a few environment variables.
+
 `__NV_PRIME_RENDER_OFFLOAD=1 __VK_LAYER_NV_optimus=NVIDIA_only __GLX_VENDOR_LIBRARY_NAME=nvidia <app_goes_here>`
 
 Some distributions offer a script called `prime-run` to ease up the process. Note: prime-run is not to be confused with prime-select, optirun or primus-run. These are entirely different things.
